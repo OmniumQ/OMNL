@@ -1,0 +1,36 @@
+{
+  "classic": {
+    "max_error": 7.898117853895377e-08,
+    "median_error": 3.6424699606663085e-10,
+    "seconds": 3.7593987170002947,
+    "pass_001": 24,
+    "pass_1e5": 24
+  },
+  "quantum": {
+    "max_error": 9.071776321822609e-05,
+    "median_error": 2.9592753231634923e-06,
+    "seconds": 2.471790435998628,
+    "pass_001": 24,
+    "pass_1e5": 18
+  },
+  "omnl": {
+    "max_error": 5.5371985774907695e-06,
+    "median_error": 2.8085490310778097e-06,
+    "seconds": 5.42340709400014,
+    "pass_001": 24,
+    "pass_1e5": 24
+  },
+  "n": 24,
+  "q_max_norm": 3.355538069627073e-12,
+  "q_max_leak": 0.0,
+  "q_max_rhs_match": 3.7994093160475216e-13,
+  "omnl_max_norm_balance": 2.065903004222492e-12,
+  "omnl_max_cut": 8.164668468277454e-13,
+  "omnl_max_refinement": 1.8530189924879267e-05,
+  "quantum_max_refinement": 0.0002575276557714618,
+  "mean_modes": 4.0,
+  "omnl_keys": 140505,
+  "classic_nfev": 72732,
+  "quantum_ham": 12480,
+  "omnl_steps": 6240
+}

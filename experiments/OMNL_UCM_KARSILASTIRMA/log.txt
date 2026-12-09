@@ -1,0 +1,78 @@
+-1 1 0 error 3.1486845478615886e-11 2.949382063942138e-06 2.949382066795954e-06
+-1 1 0.05 error 2.4034633471608143e-10 2.9344917191886556e-06 2.9345664598796135e-06
+-1 10 0 error 3.148831027677381e-11 2.949382060071041e-06 2.9493820664902657e-06
+-1 10 0.05 error 8.678072073162092e-10 2.9691684900294104e-06 2.9364639977039313e-06
+-1 100 0 error 6.323994527210083e-10 2.9493821562975743e-06 2.949382118323007e-06
+-1 100 0.05 error 7.841253923373592e-09 3.37039565740895e-05 3.0870403947704832e-06
+-1 1000 0 error 1.838896859701266e-10 2.9494447679807206e-08 2.94942474151165e-08
+/mnt/data/OMNL_UCM_KARSILASTIRMA/r02_model.py:15: RuntimeWarning: overflow encountered in square
+  q=(abs(x[:,1])**2-abs(x[:,0])**2)/np.maximum(1,np.sum(abs(x)**2,axis=1))
+/mnt/data/OMNL_UCM_KARSILASTIRMA/r02_model.py:15: RuntimeWarning: invalid value encountered in subtract
+  q=(abs(x[:,1])**2-abs(x[:,0])**2)/np.maximum(1,np.sum(abs(x)**2,axis=1))
+/mnt/data/OMNL_UCM_KARSILASTIRMA/r02_model.py:22: RuntimeWarning: overflow encountered in square
+  Hx+=.25*abs(x)**2/(1+abs(x)**2)*x
+/mnt/data/OMNL_UCM_KARSILASTIRMA/r02_model.py:22: RuntimeWarning: invalid value encountered in divide
+  Hx+=.25*abs(x)**2/(1+abs(x)**2)*x
+/mnt/data/OMNL_UCM_KARSILASTIRMA/r02_model.py:24: RuntimeWarning: overflow encountered in square
+  w=1+.25*np.sum(abs(diff)**2,axis=1)
+/mnt/data/OMNL_UCM_KARSILASTIRMA/r02_model.py:25: RuntimeWarning: invalid value encountered in matmul
+  coupling=k*B@(w[:,None]*diff)
+/mnt/data/OMNL_UCM_KARSILASTIRMA/r02_model.py:25: RuntimeWarning: overflow encountered in multiply
+  coupling=k*B@(w[:,None]*diff)
+/opt/pyvenv/lib/python3.13/site-packages/scipy/integrate/_ivp/rk.py:521: RuntimeWarning: invalid value encountered in divide
+  err5 = np.dot(K.T, self.E5) / scale
+/opt/pyvenv/lib/python3.13/site-packages/scipy/integrate/_ivp/rk.py:522: RuntimeWarning: invalid value encountered in divide
+  err3 = np.dot(K.T, self.E3) / scale
+-1 1000 0.05 error 7.898117853895377e-08 7.687562842939911e-05 7.418154137991741e-07
+0 1 0 error 6.81205037948675e-11 2.496781977390119e-06 2.496781972397368e-06
+0 1 0.05 error 2.203464213559337e-10 2.491233258784477e-06 2.4913058908117394e-06
+0 10 0 error 6.812063914681668e-11 2.4967819755284566e-06 2.496781972571034e-06
+0 10 0.05 error 7.747977673238344e-10 2.496751257731502e-06 2.492345034010581e-06
+0 100 0 error 4.6140682262763187e-10 2.4967821826406884e-06 2.496781993038436e-06
+0 100 0.05 error 7.768755886552884e-09 1.9831504947935377e-05 2.682531602276006e-06
+0 1000 0 error 1.4567021184266848e-10 2.4966230919960635e-08 2.4965557182960643e-08
+0 1000 0.05 error 7.894028993654963e-08 7.881309842952777e-05 7.288919710342297e-07
+1 1 0 error 7.642296935304093e-11 5.304238178762946e-06 5.304238178267284e-06
+1 1 0.05 error 9.809661369469262e-11 5.290287417802144e-06 5.290548415268165e-06
+1 10 0 error 7.642283882532449e-11 5.304238179645848e-06 5.304238178008894e-06
+1 10 0.05 error 7.526161137266212e-10 5.300038398969661e-06 5.291832648041491e-06
+1 100 0 error 5.533415906159128e-10 5.304238252606727e-06 5.30423818360679e-06
+1 100 0.05 error 7.7207194000957e-09 3.689700566918359e-05 5.5371985774907695e-06
+1 1000 0 error 2.6708716950562983e-10 5.303165240684572e-08 5.303107057457492e-08
+1 1000 0.05 error 7.89200475414034e-08 9.071776321822609e-05 7.307977204593622e-07
+{
+  "classic": {
+    "max_error": 7.898117853895377e-08,
+    "median_error": 3.6424699606663085e-10,
+    "seconds": 3.7593987170002947,
+    "pass_001": 24,
+    "pass_1e5": 24
+  },
+  "quantum": {
+    "max_error": 9.071776321822609e-05,
+    "median_error": 2.9592753231634923e-06,
+    "seconds": 2.471790435998628,
+    "pass_001": 24,
+    "pass_1e5": 18
+  },
+  "omnl": {
+    "max_error": 5.5371985774907695e-06,
+    "median_error": 2.8085490310778097e-06,
+    "seconds": 5.42340709400014,
+    "pass_001": 24,
+    "pass_1e5": 24
+  },
+  "n": 24,
+  "q_max_norm": 3.355538069627073e-12,
+  "q_max_leak": 0.0,
+  "q_max_rhs_match": 3.7994093160475216e-13,
+  "omnl_max_norm_balance": 2.065903004222492e-12,
+  "omnl_max_cut": 8.164668468277454e-13,
+  "omnl_max_refinement": 1.8530189924879267e-05,
+  "quantum_max_refinement": 0.0002575276557714618,
+  "mean_modes": 4.0,
+  "omnl_keys": 140505,
+  "classic_nfev": 72732,
+  "quantum_ham": 12480,
+  "omnl_steps": 6240
+}

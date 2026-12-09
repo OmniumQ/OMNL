@@ -1,0 +1,23 @@
+OMNL — 8 Aralık 2026
+Kaynak: ana arşivdeki kronoloji ve görüşme derlemesi; birebir tam sohbet dışa aktarımı değil.
+
+03 OMNL (Omnium Master Number Line): kullanıcı yeni üst sayı doğrusu tanımladı; eski ONL ve yönlü üst ONL birlikte; −0 ve +0 tek merkezin içsel yönleri; üstten alta öncelik, karşılıklı geri besleme korunur. OMNL R01 ve OMNL_UCM_KARSILASTIRMA. Katmanların kayıpsız tek temsil olasılığı; genel katman silme teoremi yok.
+04 OMNL Deney 3: geçici yeniden açılma, SAT/UNSAT parite sayımı, A_F=a+bE, E²=1, bağımsız bileşen çarpımı. R01/R02; Boole dallanması ve yüksek bağlantılı örneklerde üstel büyüme. Genel P=NP iddiası yok. Tekrar kapatıldı.
+05 OMNL Deney 1: geçici yeniden açılma, Q/C durumları, simetrik/antisimetrik dönüşüm, FLRW iki osilatör modeli, parite sektörleri, hareketli taban R01/R02, hata. Genel GR–QFT ispatı yok; tekrar kapatıldı.
+11 ONL_UCM_LITERATUR_KARSILASTIRMA: dejenere Clifford, cebir demetleri, rank-adaptif tensörler; eski iki katsayı alt cebiri, lifler arası taşıma ve yeni TT seçimi. Küçük problemler daha yavaş; ayrıştırılabilir büyük rank-1 durumlarda sıkıştırma. Makaledeki BUG algoritmasının aynen gerçekleştirilmesi değildir.
+12 ONL_UCM_BIRLESIK_R01: R05 ve X2 ortak durum uzayı, Clifford kuplajı, lif bağlantısı, SORT/AS/RAD, SR, SIM, X1/X2, OMNL/OONL. Sonlu boyutlu aday; 9 senaryo, 36 çözüm, 1800 adım, 728 boyut. Genel sonsuz boyut ve sıkı hata sertifikası açık.
+13 Kuantum bilgisayar değerlendirmesi: kullanıcı klasik performans kaybının kuantum sistemlerinde iyileşebileceği hipotezini belirtti. Clifford yönleri, üniter dönmeler, kontrollü taşıma, hibrit kontrol, rank adaptif devreler aday. Genlik kodlama bütün genliklere ücretsiz erişim değildir; doğrusal olmayan durum bağımlı evrim doğrudan üniter kapı değildir. Donanım avantajı kanıtlanmadı.
+
+OMNL ile ilgili devam eden görüşme: Kullanıcı: "OMNL dorusunda bir ust modeline geciyoruz. OONL Omnium Omega Nuber Line :)" (önceki bağlam kaydı)
+Kullanıcı: "OMNL de kaynak merkesli gene amam kaynak dahil tum sayılar super sposizyonda ve her sayı bir kure gibi dusun etarfında - ve + kaplamış. Duruma goe koşullaragore aynı ONL ve dier ONL lerdeki mantık ile hesaplanır ve hareket eder. tuhaf değil mi?" (önceki bağlam kaydı)
+Yanıt: OONL, tek merkez ve her sayı için dinamik içsel yönler. İki durum örnek, zorunlu sınırlama değil.
+Kullanıcı: "matematik tet knedi dili fizikte super posizyon"
+Yanıt: Matematik kendi diliyle, fizik süperpozisyon kavramıyla. İçsel durum, çoklu temsil, ± yön, kaynak etkileşimi, küresel geometri, koşullu seçim; fiziksel nesne varsayılmadı. ONL/OMNL/UCM korunur.
+
+Kullanıcı: "ONL bri seyler tattıysa guzel buar ust seviyeler"
+Yanıt: ONL temel, OMNL bütünleşik, OONL geometrik ve dinamik üst model. Standart matematikle özgün katkı ayrılmalı.
+
+Kullanıcı: "dejenere Clifford cebirleri, cebir demetleri ve rank-adaptif tensör ağları ONL-UCM'nin mevcut matematiksel hesaplamları yap eski uzul ve yeni usul ie yap karşılaştır"
+Yanıt: ONL_UCM_LITERATUR_KARSILASTIRMA; kesin aritmetik, lif taşıma ve TT. Eski AR alt cebiri korunuyor; yeni 8 katsayı, taşımalı 1200/1200; küçük dinamik problemler 19x yavaş, rank-1 büyük örnek 23.4x hızlı. BUG birebir uygulanmadı. Ham kod/CSV korunur.
+Kullanıcı: "bütün UCM bileşenlerinin tek denklemde eksiksiz tamamla .  bu arada performas sorunu kullandımız klasik sistemlerden kaynaklı kuantum bilgisayarlda daha iyi sonuçlar verecektir."
+Yanıt: ONL_UCM_BIRLESIK_R01, R05+X2+Clifford+nonlineer+lif kuplajı, bağlantı ve SORT/AS/RAD/SR/hata geri beslemesi. 9 senaryo,36 çözüm,1800 adım,728D; 9/9 gözlenen fark <.001, 0/9 analitik sertifika <.001; 39 kübit kapasite örneği. Donanım hızlanması hipotez; tüm 44 yöntem ve sonsuz boyut ispatı açık.

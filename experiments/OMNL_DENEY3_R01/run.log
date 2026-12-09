@@ -1,0 +1,76 @@
+random_6_0 SAT 8 13 6 0
+random_6_1 UNSAT 0 7 3 0
+random_6_2 SAT 1 9 4 0
+random_6_3 SAT 11 9 4 0
+random_6_4 SAT 2 7 3 0
+random_6_5 UNSAT 0 7 3 0
+random_8_0 SAT 9 19 9 0
+random_8_1 SAT 9 15 7 0
+random_8_2 UNSAT 0 9 4 0
+random_8_3 SAT 9 13 6 0
+random_8_4 SAT 5 7 3 0
+random_8_5 UNSAT 0 9 4 0
+random_10_0 SAT 21 29 14 0
+random_10_1 SAT 6 15 7 0
+random_10_2 UNSAT 0 7 3 0
+random_10_3 SAT 18 23 11 0
+random_10_4 UNSAT 0 7 3 0
+random_10_5 UNSAT 0 9 4 0
+random_12_0 SAT 53 37 17 1
+random_12_1 SAT 2 11 5 0
+random_12_2 SAT 1 11 5 0
+random_12_3 SAT 28 33 16 0
+random_12_4 SAT 1 17 8 0
+random_12_5 SAT 1 9 4 0
+one_clause SAT 7 5 2 0
+full_unsat UNSAT 0 5 2 0
+unique SAT 1 1 0 0
+free SAT 16 1 0 0
+cancel SAT 2 3 1 0
+chain_20 SAT 223317 147 63 10
+equality_20 SAT 2 3 1 0
+cycle_20_False SAT 2 3 1 0
+cycle_20_True UNSAT 0 3 1 0
+chain_50 SAT 19426970897100 1027 408 105
+equality_50 SAT 2 3 1 0
+cycle_50_False SAT 2 3 1 0
+cycle_50_True UNSAT 0 3 1 0
+chain_100 SAT 331800673921785084815380861 4291 1617 528
+equality_100 SAT 2 3 1 0
+cycle_100_False SAT 2 3 1 0
+cycle_100_True UNSAT 0 3 1 0
+star_10 SAT 513 3 1 0
+star_12 SAT 2049 3 1 0
+star_16 SAT 32769 3 1 0
+stress_16_0 SAT 8 19 9 0
+stress_16_1 SAT 14 29 14 0
+stress_16_2 SAT 2 21 10 0
+stress_16_3 SAT 10 29 14 0
+stress_16_4 SAT 23 37 17 1
+stress_20_0 SAT 14 41 20 0
+stress_20_1 SAT 61 51 24 1
+stress_20_2 SAT 8 29 14 0
+stress_20_3 UNSAT 0 21 10 0
+stress_20_4 SAT 2 25 12 0
+stress_24_0 SAT 1 19 9 0
+stress_24_1 SAT 46 49 24 0
+stress_24_2 UNSAT 0 45 22 0
+stress_24_3 SAT 9 45 22 0
+stress_24_4 SAT 2 27 13 0
+stress_28_0 SAT 11 75 37 0
+stress_28_1 SAT 12 35 17 0
+stress_28_2 SAT 4 51 25 0
+stress_28_3 SAT 191 149 70 4
+stress_28_4 UNSAT 0 41 20 0
+stress_32_0 SAT 4 71 35 0
+stress_32_1 SAT 3 53 26 0
+stress_32_2 UNSAT 0 85 42 0
+stress_32_3 SAT 216 163 77 4
+stress_32_4 UNSAT 0 51 25 0
+archive 44 Counter({'SAT': 33, 'UNSAT': 11}) {'calls': 5848, 'branches': 2258, 'forced': 4391, 'zero_prunes': 115, 'free_variables': 1794, 'component_splits': 644, 'cache_hits': 2465, 'key_evals': 66152, 'recovery_checks': 2258}
+stress 25 Counter({'SAT': 20, 'UNSAT': 5}) {'calls': 1261, 'branches': 608, 'forced': 4662, 'zero_prunes': 491, 'free_variables': 149, 'component_splits': 10, 'cache_hits': 12, 'key_evals': 11329, 'recovery_checks': 608}
+size 16 calls 19 37 median 29
+size 20 calls 21 51 median 29
+size 24 calls 19 49 median 45
+size 28 calls 35 149 median 51
+size 32 calls 51 163 median 71

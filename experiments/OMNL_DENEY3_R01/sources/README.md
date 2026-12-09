@@ -1,0 +1,10 @@
+# ONL Deney 3 — R10
+
+Kaynak halkası: Z[z,epsilon]/(epsilon^2-tau). Her atama z^(ihlal sayısı) epsilon^(Hamming ağırlığı) ile kodlanır. tau=1 altında epsilon=1 homomorfizması toplam sayıyı verir. Katsayılar Python tamsayılarıdır. Tam sayı dal toplamı S ve farkı D yerel olarak (S+D)/2 ve (S-D)/2 ile geri alınır; bu, bütün giriş faktörlerinin terslenmesi değildir. Geri izleme minimum enerjili tanık üretir. Adaptif sıra minimum mevcut komşu sayısını kullanır; standart değişken eliminasyonudur.
+
+## Çalıştırma
+Python 3 + NumPy. `python r10.py`, `python compare.py`, `python decision.py`. Seed 3010. Zaman ölçümleri değişebilir. `inputs.json` ana formülleri içerir. `run.log` ana çalıştırma çıktısıdır. `cases.csv` 44 formül; 31 tam sayım ve 13 yapılandırılmış analitik kontrol. 155 koşul denetimi, 71 modüler rank (bir ek modül dahil), 396 kuantum durum hesabı. 17.770 yerel toplam/fark kontrolü. 697.576 seyrek katsayı çarpımı. 410.518 toplam kayıt katsayısı; bu bayt ölçümü değildir. Adaptif ve doğal sıra karşılaştırmasında doğal sıra kayıt tutmaz; süreler bu yüzden eşdeğer değildir. Genişlik sınırı 11, aşılması UNSAT değildir.
+
+`compare.py`: aynı adaptif sırada kaynak/parite işaretli ve skaler enerji histogramı karşılaştırması, her ikisinde kayıt kapalı. Skaler 541.696, ONL 697.576 katsayı çarpımı. Negatif tau=-2 için ek üç değişkenli karşı örnek ana 44 formülden ayrıdır. `decision.py`: 44 formülde min-plus karar ve tanık; ayrıca 30 daha büyük rastgele formülde yalnızca eliminasyon genişliği ölçülür, SAT çözümü üretilmez.
+
+Kuantum durumları önceden hesaplanan çözüm sayısından oluşturulur; fiziksel QPU veya etkin durum hazırlama iddiası yok. Kaynak genişletmesi geri kazanımı sağlar, çözüm ağırlığını artırmaz. Fourier ve Hankel değerlendirmeleri önceki hesaplanan histogramı kullanır. Tam QFT, çok boyutlu kuplaj, 49 konu x 44 yöntem, genel polinomsal zaman, yeni alt sınır ispatı gerçekleştirilmedi. Bilinen cebirsel ve algoritmik yöntemlerin ONL altında birleştirilmesi; bilimsel özgünlük ve gerçek donanım avantajı gösterilmedi.

@@ -1,0 +1,9 @@
+{
+  "H_final": 0.3662329442833127,
+  "t_final": 1.5129958558518695,
+  "det_error": 9.51633216672576e-12,
+  "max_q_sample": 0.41504008013084415,
+  "analytic_q_bound": 0.7777777777777778,
+  "analytic_joint_tail_prob_bound_N72": 0.0004993848389225993,
+  "sample_joint_tail_prob_bound_N72": 4.663460661469501e-14
+}
